@@ -16,6 +16,7 @@ COPY docker/nginx.conf /etc/nginx/nginx.conf
 COPY docker/entrypoint.sh /entrypoint.sh
 COPY docker/create-repo.sh /usr/local/bin/create-repo.sh
 COPY docker/delete-repo.sh /usr/local/bin/delete-repo.sh
+COPY templates/ /usr/local/share/repo-templates/
 
 # Ensure scripts are executable
 RUN chmod +x /entrypoint.sh && \
